@@ -72,10 +72,8 @@ Solo **una** función pertenece a un toolbox de procesamiento de imágenes: `bwl
 14. Descartar la figura si **no corresponde a un color de pieza**.
 15. Medir sus **rasgos geométricos**: área, relleno, solidez, vértices y entrantes.
 16. **Clasificar la forma** mediante un árbol de decisión (cruz, triángulo, cuadrado, círculo, pentágono o Y).
-17. Calcular el **centroide** y determinar la casilla:
-    - Fila = `cy ÷ 100`
-    - Columna = `cx ÷ 100`
-18. **Guardar** la pieza: fila, columna, forma, color y rasgos (máximo 32 piezas).
+
+17. **Guardar** la pieza: fila, columna, forma, color y rasgos (máximo 32 piezas).
 
 ### 3.4 Salida (`vision_pi.m`)
 
@@ -83,4 +81,7 @@ Solo **una** función pertenece a un toolbox de procesamiento de imágenes: `bwl
 20. Construir una cadena con las **64 casillas** del tablero y enviarla a Python.
 
 ---
+# 4 Diagramas de Flujo: Detección y Clasificación de Piezas
+
+<img width="836" height="1134" alt="Captura de pantalla 2026-11-30 133455" src="https://github.com/user-attachments/assets/9c6fe203-b719-4c5a-9462-723e305e8e92" />
 
